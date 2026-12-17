@@ -1,0 +1,54 @@
+x StartUp
+x Boot
+- System
+  - kernal -- in progress
+  - config
+  - permissons
+  - scheduler
+- apis
+  - device
+  - fs
+  - network
+  - window
+- managers --more work/improvment can be done
+  - appManager -- in progress
+  x driverManager 
+  x eventManager 
+  x serviceManager
+  x windowManager 
+  x commandManager
+- Drivers - basic
+  x drive
+  x generic
+  x modem
+  x monitor  
+  x printer
+  x redstone_relay
+  x speaker
+- Services
+  x clock
+  - desktop
+  x filesystem -test
+  x logger
+  - network -test
+  - notification
+  x terminal
+  - user
+- Commands
+  x clear
+  x echo
+  x help
+  x shutdown
+  x version
+- Lib
+  - colors
+  - json
+  - math
+  - ui
+  - utils
+
+- Apps
+  - Diagnostics apps
+    - network Test --in progress
+
+-Future ideas

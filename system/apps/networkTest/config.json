@@ -1,0 +1,41 @@
+{
+    "startup":{
+        "name":"Network Testing",
+        "id":"networkTester",
+        "version":"1.0.0",
+        "entry":"main.lua",
+        "author":"RandomMoth64",
+        "description":"Network diagnostics and testing utilitys.",
+        "catigorys":["Utilites"]
+    },
+    "window":{
+
+    },
+    "permissions":{
+        "filesystem":[
+            "read"
+        ],
+        "network":[
+            "send",
+            "receive"
+        ]
+    },
+    "dependencies":{
+        "services":[
+            "fileSystem",
+            "network"
+        ],
+        "libraries":[
+            "json",
+            "ui"
+        ]
+    },
+    "runtime":{
+        "autostart":true,
+        "runinbackground":false,
+        "singleinstance":true
+    },
+    "settings":{
+
+    }
+}

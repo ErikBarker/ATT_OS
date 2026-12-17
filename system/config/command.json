@@ -1,0 +1,11 @@
+{
+    "enabled":[
+        "clear",
+        "echo",
+        "help",
+        "shutdown"
+    ],
+    "disabled":[
+        "version"
+    ]
+}

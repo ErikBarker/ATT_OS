@@ -1,0 +1,8 @@
+{
+    "Lua.diagnostics.globals": [
+    "os", "rs", "term", "colors", "keys", "textutils", "peripheral",
+    "turtle", "rednet", "disk", "gps", "http", "vector", "window",
+    "commands", "paintutils", "settings", "redstone", "parallel", "shell",
+    "sleep"
+  ]
+}

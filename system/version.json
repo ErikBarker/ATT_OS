@@ -1,0 +1,29 @@
+{
+    "MainOS Features":{
+        "Operating System":"0.0.1",
+        "Kernal":"0.0.1",
+        "Managers":{
+            "AppManager":"0.0.1",
+            "CommandManager":"0.0.1",
+            "DriverManager":"0.0.1",
+            "EventManager":"0.0.1",
+            "ServiceManager":"0.0.1",
+            "WindowManager":"0.0.1"
+        },
+        "apis":{
+
+        }
+    },
+    "drivers":{
+
+    },
+    "libraries":{
+
+    },
+    "packages":{
+
+    },
+    "apps":{
+        
+    }
+}
