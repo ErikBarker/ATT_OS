@@ -22,9 +22,9 @@
 - Monolithic kernal
 
 ## Steps
-0. [ ] prjct structure
-1. [ ] base kernal
-    - [ ] entriey point
+0. [x] prjct structure
+1. [x] base kernal
+    - [x] entriey point
     - [ ] kernal init sys
     - [ ] base logging system
         - log levels (log, warn, error, debug)
